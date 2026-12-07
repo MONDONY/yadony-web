@@ -28,6 +28,23 @@ describe('public/_redirects', () => {
   })
 
   it.each([
+    ['/i/*', 'https://prod.yadony.com/i/:splat'],
+    ['/c/*', 'https://prod.yadony.com/c/:splat'],
+  ])('redirige la page à jeton %s vers le VPS en 302', (from, to) => {
+    expect(ruleFor(from)).toEqual([from, to, '302'])
+  })
+
+  it("garde /c/ hors des liens universels iOS (page publique lisible sans l'app)", () => {
+    const aasa = JSON.parse(
+      readFileSync(resolve(__dirname, '../../../public/.well-known/apple-app-site-association'), 'utf8'),
+    )
+    const paths = aasa.applinks.details.flatMap((d: { components: { '/': string }[] }) =>
+      d.components.map((c) => c['/']),
+    )
+    expect(paths.some((p: string) => p.startsWith('/c'))).toBe(false)
+  })
+
+  it.each([
     ['/legal/terms', '/cgu'],
     ['/legal/privacy', '/confidentialite'],
     ['/legal/account-deletion', '/suppression-compte'],

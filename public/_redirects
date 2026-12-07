@@ -20,6 +20,17 @@
 /annonce/* https://prod.yadony.com/annonce/:splat 301
 /demande/* https://prod.yadony.com/demande/:splat 301
 
+# Pages publiques à jeton servies par le back (Thymeleaf, Nginx du VPS) :
+# /i/{jeton} invitation à rejoindre une société comme porteur ou magasinier,
+# /c/{jeton} suivi d'un colis hors Yadony envoyé par WhatsApp ou SMS par le
+# voyageur. 302, pas 301 : ces pages peuvent un jour être rendues par ce site,
+# un 301 resterait en cache chez les navigateurs. /c/ n'est volontairement ni
+# dans l'AASA ni dans les liens d'app Android : la page doit rester lisible
+# par tous (destinataire sans l'app, téléphone non lié) ; elle ouvre l'app par
+# son bouton « Ouvrir dans Yadony » (yadony://external-parcel).
+/i/* https://prod.yadony.com/i/:splat 302
+/c/* https://prod.yadony.com/c/:splat 302
+
 # Lien de parrainage partagé par l'app (ReferralService, yadony-back) :
 # https://yadony.com/r/{code}. La page d'atterrissage est prérendue une seule
 # fois, sans le code, et le lit dans la requête (app/pages/parrainage.vue).

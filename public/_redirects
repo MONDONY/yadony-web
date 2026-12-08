@@ -47,3 +47,9 @@
 # yadony.com/android. 302 pour pouvoir changer de cible sans cache tenace
 # chez les navigateurs.
 /android https://play.google.com/store/apps/details?id=com.yadony.yadony 302
+
+# Lien court vers l'app, iPhone et Android : yadony.com/app. Il est écrit dans
+# les messages de suivi d'un colis hors Yadony et derrière « Télécharger l'app »
+# de la page /c/ (yadony-back, yadony.external-parcels.app-download-url). Il mène
+# à la section de téléchargement de l'accueil, qui propose les deux stores.
+/app /#telecharger 302

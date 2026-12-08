@@ -71,6 +71,13 @@ describe('public/_redirects', () => {
     expect(ruleFor('/android')).toEqual(['/android', playStoreUrl, '302'])
   })
 
+  it('mène /app vers la section de téléchargement de l’accueil (302)', () => {
+    expect(ruleFor('/app')).toEqual(['/app', '/#telecharger', '302'])
+    // L'ancre doit exister : sans elle, le lien partagé ouvrirait le haut de l'accueil.
+    const section = readFileSync(resolve(__dirname, '../../../app/components/sections/DownloadCta.vue'), 'utf8')
+    expect(section).toContain('id="telecharger"')
+  })
+
   it('ne laisse plus pro.yadony.com que sur les chemins du portail pro', () => {
     const proRules = rules.filter(([, target]) => target?.includes('//pro.yadony.com'))
     expect(proRules.map(([from]) => from)).toEqual(['/pro', '/pro/*'])

@@ -783,6 +783,11 @@
               "p": [
                 "C'est tout. Yadony ne stocke aucune autre donnée personnelle en interne. Le reste est géré par nos partenaires spécialisés, décrits ci-dessous."
               ]
+            },
+            {
+              "p": [
+                "Exception : si vous utilisez l'achat en ligne livré chez le voyageur, Yadony conserve aussi les données de ce service, dont l'adresse de réception du voyageur (article 4, « L'achat en ligne livré chez le voyageur »)."
+              ]
             }
           ]
         },
@@ -968,6 +973,40 @@
               ]
             },
             {
+              "sub": "L'achat en ligne livré chez le voyageur",
+              "p": [
+                "Si vous utilisez ce service (article 4 des CGU), Yadony traite les données suivantes, pour faire livrer l'achat chez le voyageur, suivre le colis et traiter un problème ou un litige :"
+              ],
+              "ul": [
+                "L'adresse où le voyageur reçoit le carton (rue, complément, code postal, ville, pays) et le nom à écrire dessus, donnés par le voyageur",
+                "La liste des articles souhaités (nom, quantité, taille ou couleur, prix, lien et photo), et le lien ou la capture du panier",
+                "Les informations de commande enregistrées par l'expéditeur : boutique, montant, numéro, date de livraison prévue, lien de suivi et capture de la confirmation",
+                "Les photos du carton et de son contenu, prises par le voyageur, avec la date de réception, le poids et, s'il y en a un, le problème signalé",
+                "Le montant que le destinataire remet au voyageur, quand le transport est payé en espèces"
+              ]
+            },
+            {
+              "p": [
+                "Qui voit ces données :"
+              ],
+              "ul": [
+                "L'adresse et le nom sur le colis : le voyageur et l'expéditeur. L'expéditeur les voit une fois la demande acceptée et le transport payé ou, pour un paiement en espèces, une fois les frais de service réglés par le voyageur. Il les donne lui-même au marchand pour la livraison. La fiche du colis ne les lui montre plus une fois le colis livré, annulé ou refusé, mais une capture de commande qu'il a ajoutée peut encore les montrer",
+                "Les articles, le panier et les informations de commande : le voyageur et l'expéditeur. Le voyageur voit les articles et le panier avant d'accepter la demande",
+                "Les photos, le poids et le problème signalé : le voyageur et l'expéditeur. Une photo de la réception apparaît aussi sur la page de suivi du colis, à l'étape de départ",
+                "Le montant en espèces : le voyageur, l'expéditeur et le destinataire. Il est affiché sur la page de suivi, de l'acceptation du colis à sa livraison. Cette page s'ouvre sans compte : toute personne qui a le lien peut la voir",
+                "L'équipe Yadony, pour aider les utilisateurs et traiter un problème ou un litige. L'adresse, les captures et le lien de suivi de la commande sont réservés aux membres de l'équipe autorisés à consulter les fiches des utilisateurs"
+              ]
+            },
+            {
+              "p": [
+                "Si le voyageur indique sur son trajet qu'il reçoit des achats en ligne, les autres utilisateurs voient seulement cette information et le poids maximum. Son adresse et le nom sur le colis ne sont pas montrés avec le trajet.",
+                "C'est l'expéditeur, et non Yadony, qui donne l'adresse au marchand. Le marchand et son transporteur la traitent selon leurs propres règles et peuvent être établis hors de l'Union européenne.",
+                "Quand vous ajoutez un article depuis le site d'une boutique ouvert dans l'application, celle-ci lit sur la page le nom, le prix, la photo et le lien de l'article. Elle ne lit pas ce que vous saisissez sur ce site : identifiants, adresse, carte bancaire. Votre liste est gardée sur votre téléphone, 7 jours après sa dernière modification, et s'efface à la déconnexion. Yadony ne la reçoit que si vous envoyez une demande à un voyageur.",
+                "Avant d'ajouter une capture, masquez ce qui ne concerne pas la commande, par exemple votre moyen de paiement.",
+                "Les règles de cette politique sur l'achat en ligne livré chez le voyageur (articles 2, 4, 5, 6, 7, 9 et 15) s'appliquent à partir du [DATE D'ENTRÉE EN VIGUEUR À FIXER]."
+              ]
+            },
+            {
               "sub": "Le badge GP Pro",
               "p": [
                 "Si vous demandez le badge GP Pro (article 8 des CGU), Yadony traite les données suivantes, dans le seul but d'examiner votre demande et d'afficher le badge :"
@@ -1007,6 +1046,7 @@
                 "Photos de colis, photos de livraison : Cloudflare. Accès via lien temporaire sécurisé uniquement",
                 "Demande de badge GP Pro (fréquence, nom commercial, statut, décisions et motifs) : Yadony (base de données interne). Justificatifs facultatifs : consultables uniquement par les administrateurs Yadony, par lien temporaire de 15 minutes, et supprimés dès la décision",
                 "Historique des transactions, scans, évaluations : Yadony (base de données interne). Accès : oui, nécessaire au fonctionnement du service",
+                "Achat en ligne livré chez le voyageur (adresse de réception, nom sur le colis, articles, informations de commande, montant en espèces) : Yadony (base de données interne). Photos et captures : Cloudflare, accès via lien temporaire. Accès Yadony : oui, l'adresse et les captures étant réservées aux membres de l'équipe autorisés (article 4)",
                 "Assistant IA et « Créer avec l'IA » : fournisseur d'IA tiers (Anthropic, modèle Claude), après votre accord dans l'application, sans nom, téléphone, e-mail ni identifiant. Yadony ne conserve pas le contenu des conversations, sauf si vous choisissez de parler à un humain (ticket du support)",
                 "Messages entre utilisateurs : Yadony (chiffrés). Contenu chiffré, accès restreint aux litiges"
               ]
@@ -1025,6 +1065,7 @@
                 "Stockage des images via Cloudflare : exécution du contrat et intérêt légitime (preuve en cas de litige)",
                 "Historique des transactions : obligation légale (comptabilité et fiscalité)",
                 "Scans et traçabilité du colis : exécution du contrat et intérêt légitime",
+                "Achat en ligne livré chez le voyageur (adresse de réception, nom sur le colis, articles, commande, photos, montant en espèces) : exécution du contrat (CGU) et intérêt légitime (preuve en cas de problème ou de litige)",
                 "Détection de fraude et sécurité : intérêt légitime",
                 "Évaluations et réputation : intérêt légitime",
                 "Examen des demandes de badge GP Pro, affichage du badge et trace des décisions : exécution du contrat (CGU, article 8) et intérêt légitime (fiabilité des profils mis en avant)",
@@ -1050,6 +1091,8 @@
               "sub": "Autres cas de partage",
               "ul": [
                 "Entre utilisateurs : votre prénom, votre photo de profil, votre note et votre badge sont visibles par les autres utilisateurs dans le cadre normal du service.",
+                "Achat en ligne livré chez le voyageur : l'adresse de réception et le nom sur le colis sont montrés à l'expéditeur, qui les donne au marchand. Les articles et la commande sont montrés au voyageur, les photos à l'expéditeur (article 4).",
+                "Page de suivi d'un achat en ligne : toute personne qui a le lien peut voir la photo de réception affichée à l'étape de départ et, pour un transport payé en espèces, le montant à remettre au voyageur.",
                 "Avec les autorités : si la loi l'exige (réquisition judiciaire, obligation fiscale, lutte contre le blanchiment), nous sommes tenus de communiquer certaines données aux autorités compétentes.",
                 "En cas de litige : les preuves pertinentes (scans, lien vers les photos Cloudflare, messages) peuvent être partagées entre les parties impliquées.",
                 "Cession de l'entreprise : en cas de fusion ou d'acquisition, vos données pourraient être transférées au repreneur. Vous en seriez informé au préalable."
@@ -1098,6 +1141,9 @@
                 "Données KYC (Didit) : conservées par Didit selon les paramètres définis par Yadony et la politique de Didit",
                 "Données de paiement (Stripe) : gérées par Stripe selon leur politique",
                 "Images des colis (Cloudflare) : 5 ans, liens temporaires, preuve en cas de litige",
+                "Achat en ligne livré chez le voyageur, photos et captures (carton et contenu, articles, panier, commande) : [DURÉE À FIXER]. Si un carton est signalé chez le voyageur alors que le colis est annulé ou refusé, les photos prises par le voyageur sont gardées au moins 30 jours après ce signalement",
+                "Achat en ligne livré chez le voyageur, adresse de réception et nom sur le colis : [DURÉE À FIXER]. En cas de suppression du compte : article 15",
+                "Achat en ligne livré chez le voyageur, liste des articles et informations de commande : [DURÉE À FIXER]",
                 "Historique des transactions : 5 ans, obligation comptable et fiscale",
                 "Scans et géolocalisation : 5 ans, preuve en cas de litige",
                 "Messages dans la messagerie : 2 ans après la transaction, résolution de litiges",
@@ -1212,6 +1258,8 @@
                 "Images des colis (Cloudflare) : les liens deviennent inaccessibles. Les fichiers sont supprimés selon la politique Cloudflare.",
                 "Messages dans la messagerie : supprimés.",
                 "Carnet de destinataires : nettoyé.",
+                "Achat en ligne livré chez le voyageur, si vous êtes le voyageur : votre adresse de réception et le nom sur le colis sont effacés. Si l'expéditeur a déjà vu l'adresse et que le colis n'est pas livré, ils sont effacés 30 jours après la suppression définitive, pour pouvoir retrouver un carton encore en chemin. Yadony ne peut pas effacer l'adresse chez le marchand, son transporteur ou l'expéditeur.",
+                "Achat en ligne livré chez le voyageur, articles, informations de commande, photos et captures : conservés avec l'historique du colis, pendant les durées de l'article 9. Une capture de commande peut montrer l'adresse de réception.",
                 "Justificatifs d'une demande de badge GP Pro : supprimés.",
                 "Historique des transactions : conservé 5 ans (obligation légale comptable). Ces données sont anonymisées au maximum.",
                 "Si un litige est en cours, le compte est maintenu jusqu'à la clôture du litige, puis supprimé."

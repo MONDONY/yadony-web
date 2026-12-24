@@ -13,6 +13,7 @@ E-mail address: identifying you and sending you transaction summaries
 Date of birth: verifying that you are an adult (18 minimum)
 City of residence: making it easier to match you with travellers near you
 That is all. Yadony stores no other personal data internally. The rest is handled by our specialised partners, described below.
+Exception: if you use online purchases delivered to the traveller, Yadony also keeps the data of that service, including the traveller's receiving address (article 4, “Online purchase delivered to the traveller”).
 3. Our partners and the data they handle for us
 We chose to entrust each type of sensitive data to the world specialist in that field. Here is exactly who handles what.
 3.1 Google Firebase: authentication and account security
@@ -90,6 +91,24 @@ Connection data (date, device, anonymised): account security and fraud detection
 Trip searches, when you are signed in (departure and arrival cities, dates, number of trips found): letting you know once if a matching trip is posted while your search had found nothing. No contact details are stored with it: your email address is read at the time of sending. Retention: 30 days after the last search
 Identity verification reminders: number of reminders received and date of any unsubscription, so that we never send more than three per attempt, nor any after you unsubscribe. Retention: lifetime of the account
 App usage data (screens viewed, actions taken, session recordings) is measured with PostHog (see article 3.6). It is linked to your account's technical identifier, never to your phone number, e-mail address or name, and session recordings mask personal data and sensitive screens on your device (article 3.6). In the European Union, the European Economic Area, the United Kingdom and Switzerland (or if your country cannot be determined), this measurement is only turned on with your explicit consent, requested right after you enter your verification code, then repeated at most three times, three days apart, as long as you have not answered. Elsewhere, it is on by default. In every case, you can turn it off at any time in the app: Profile tab, ☰ menu, Settings, Privacy, “Usage statistics”.
+Online purchase delivered to the traveller
+If you use this service (article 4 of the Terms of Use), Yadony processes the following data, to have the purchase delivered to the traveller, track the parcel and deal with a problem or a dispute:
+The address where the traveller receives the package (street, additional details, postcode, city, country) and the name to write on it, given by the traveller
+The list of items wanted (name, quantity, size or colour, price, link and photo), and the link to or screenshot of the basket
+The order information recorded by the sender: shop, amount, number, expected delivery date, tracking link and screenshot of the confirmation
+The photos of the package and its contents, taken by the traveller, with the date of receipt, the weight and, if there is one, the problem reported
+The amount the recipient hands to the traveller, when the transport is paid in cash
+Who sees this data:
+The address and the name on the parcel: the traveller and the sender. The sender sees them once the request has been accepted and the transport paid for or, for a cash payment, once the traveller has paid the service fee. The sender gives them to the merchant for delivery. The parcel page no longer shows them to the sender once the parcel has been delivered, cancelled or refused, but an order screenshot added by the sender may still show them
+The items, the basket and the order information: the traveller and the sender. The traveller sees the items and the basket before accepting the request
+The photos, the weight and the problem reported: the traveller and the sender. A photo of the receipt also appears on the parcel tracking page, at the departure step
+The cash amount: the traveller, the sender and the recipient. It is shown on the tracking page, from acceptance of the parcel until its delivery. That page opens without an account: anyone who has the link can see it
+The Yadony team, to help users and deal with a problem or a dispute. The address, the screenshots and the order tracking link are restricted to team members authorised to view user records
+If the traveller states on their trip that they receive online purchases, other users see only that information and the maximum weight. Their address and the name on the parcel are not shown with the trip.
+It is the sender, not Yadony, who gives the address to the merchant. The merchant and its carrier process it under their own rules and may be established outside the European Union.
+When you add an item from a shop's website opened in the application, the application reads the item's name, price, photo and link on the page. It does not read what you enter on that website: login details, address, bank card. Your list is kept on your phone, for 7 days after its last change, and is erased when you sign out. Yadony receives it only if you send a request to a traveller.
+Before adding a screenshot, hide anything that does not concern the order, such as your means of payment.
+The rules of this policy on online purchases delivered to the traveller (articles 2, 4, 5, 6, 7, 9 and 15) apply from [EFFECTIVE DATE TO BE SET].
 The GP Pro badge
 If you request the GP Pro badge (article 8 of the Terms of Use), Yadony processes the following data, solely to review your request and display the badge:
 The travel frequency you state
@@ -112,6 +131,7 @@ Error reports and problem reports: Sentry
 Parcel and delivery photos: Cloudflare. Access only through secure temporary links
 GP Pro badge request (frequency, trading name, status, decisions and reasons): Yadony (internal database). Optional supporting documents: viewable only by Yadony administrators, through a 15-minute temporary link, and deleted as soon as the decision is made
 Transaction history, scans, ratings: Yadony (internal database). Access: yes, needed to run the service
+Online purchase delivered to the traveller (receiving address, name on the parcel, items, order information, cash amount): Yadony (internal database). Photos and screenshots: Cloudflare, access through a temporary link. Yadony access: yes, with the address and the screenshots restricted to authorised team members (article 4)
 AI assistant and “Create with AI”: third-party AI provider (Anthropic, Claude model), after your consent in the app, with no name, phone number, email or identifier. Yadony does not keep the content of conversations, unless you choose to talk to a human (support ticket)
 Messages between users: Yadony (encrypted). Encrypted content, access restricted to disputes
 6. The legal basis for each processing operation
@@ -123,6 +143,7 @@ Payment processing and escrow via Stripe: performance of the contract
 Image storage via Cloudflare: performance of the contract and legitimate interest (evidence in disputes)
 Transaction history: legal obligation (accounting and tax)
 Parcel scans and traceability: performance of the contract and legitimate interest
+Online purchase delivered to the traveller (receiving address, name on the parcel, items, order, photos, cash amount): performance of the contract (Terms of Use) and legitimate interest (evidence in the event of a problem or a dispute)
 Fraud detection and security: legitimate interest
 Ratings and reputation: legitimate interest
 Review of GP Pro badge requests, display of the badge and record of decisions: performance of the contract (Terms of Use, article 8) and legitimate interest (reliability of the profiles highlighted)
@@ -134,6 +155,8 @@ Yadony never sells your data to third parties. The only data sharing that takes 
 Other sharing cases
 Beyond those partners:
 Between users: your first name, profile photo, rating and badge are visible to other users as part of the normal service.
+Online purchase delivered to the traveller: the receiving address and the name on the parcel are shown to the sender, who gives them to the merchant. The items and the order are shown to the traveller, the photos to the sender (article 4).
+Tracking page of an online purchase: anyone who has the link can see the receipt photo shown at the departure step and, for transport paid in cash, the amount to hand to the traveller.
 With the authorities: where the law requires it (judicial requisition, tax obligation, anti-money-laundering), we must disclose certain data to the competent authorities.
 In a dispute: the relevant evidence (scans, link to the Cloudflare photos, messages) may be shared between the parties involved.
 Business transfer: in the event of a merger or acquisition, your data could be transferred to the acquirer. You would be informed beforehand.
@@ -152,6 +175,9 @@ Authentication data (Firebase): managed by Google Firebase under its own policy
 KYC data (Didit): kept by Didit according to the settings defined by Yadony and Didit's policy
 Payment data (Stripe): managed by Stripe under its own policy
 Parcel images (Cloudflare): 5 years, temporary links, evidence in disputes
+Online purchase delivered to the traveller, photos and screenshots (package and contents, items, basket, order): [RETENTION PERIOD TO BE SET]. If a package is reported at the traveller's address when the parcel has been cancelled or refused, the photos taken by the traveller are kept for at least 30 days after that report
+Online purchase delivered to the traveller, receiving address and name on the parcel: [RETENTION PERIOD TO BE SET]. If the account is deleted: article 15
+Online purchase delivered to the traveller, list of items and order information: [RETENTION PERIOD TO BE SET]
 Transaction history: 5 years, accounting and tax obligation
 Scans and geolocation: 5 years, evidence in disputes
 Messages in the messaging system: 2 years after the transaction, dispute resolution
@@ -204,6 +230,8 @@ Didit data (ID document, selfie): deleted according to the retention settings Ya
 Parcel images (Cloudflare): the links become inaccessible. Files are deleted under Cloudflare's policy.
 Messages in the messaging system: deleted.
 Recipient address book: cleared.
+Online purchase delivered to the traveller, if you are the traveller: your receiving address and the name on the parcel are erased. If the sender has already seen the address and the parcel has not been delivered, they are erased 30 days after final deletion, so that a package still on its way can be found. Yadony cannot erase the address held by the merchant, its carrier or the sender.
+Online purchase delivered to the traveller, items, order information, photos and screenshots: kept with the parcel history, for the periods in article 9. An order screenshot may show the receiving address.
 Supporting documents for a GP Pro badge request: deleted.
 Transaction history: kept for 5 years (statutory accounting obligation). This data is anonymised as far as possible.
 If a dispute is in progress, the account is kept until the dispute is closed, then deleted.

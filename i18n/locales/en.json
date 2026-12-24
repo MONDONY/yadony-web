@@ -344,7 +344,8 @@
               "p": [
                 "Yadony is an intermediary. It connects travellers and senders, secures payments and provides tracking and dispute-management tools. Yadony is not a carrier: it does not physically transport parcels.",
                 "Travellers are private individuals or transport professionals.",
-                "Yadony operates on international corridors between Europe, the United States, Canada and Africa. The list of available corridors can be consulted in the application and may change."
+                "Yadony operates on international corridors between Europe, the United States, Canada and Africa. The list of available corridors can be consulted in the application and may change.",
+                "Yadony also lets you have an online purchase delivered to a traveller, who then carries it to the recipient. The sender chooses the item, buys it from the merchant themselves and pays the merchant directly. Yadony does not sell the item, does not collect its price and is not affiliated with any merchant. Delivery to the traveller, the warranty, exchanges and refunds for the item are the merchant's responsibility."
               ]
             }
           ]
@@ -395,6 +396,18 @@
                 "Goods intended for resale must be declared as such in the parcel description. Customs duties and taxes are paid by the sender. The traveller remains free to refuse to carry them.",
                 "The following additions to this article apply from 10 December 2026: power banks; cash and means of payment; gold, precious metals, precious stones and valuable jewellery; prescription medicines; meat, milk and dairy products sent to the European Union; declaration of goods intended for resale."
               ]
+            },
+            {
+              "sub": "Online purchase delivered to the traveller",
+              "p": [
+                "Before accepting the request, the traveller sees the planned items, agrees to receive the package and gives the address where the merchant will deliver it. This address is shown to the sender once the request has been accepted and the transport paid for or, for a cash payment, once the traveller has paid the service fee. It may only be used to deliver this purchase. The sender must not order anything before receiving it.",
+                "Prohibited items are also prohibited for an online purchase, and customs duties and taxes are still paid by the sender. No handover appointment is set: the rules in Article 5 on that appointment do not apply.",
+                "When the package arrives, the traveller opens it, checks its contents, weighs it and photographs it. The sender accepts this opening and these photos by using this service. If everything is as expected, the traveller confirms receipt in the application. Before their departure, this confirmation counts as handover of the parcel: the sender can then no longer cancel in the application and, if there is a difficulty, contacts the Yadony team.",
+                "If an item is missing, different, damaged or prohibited, the traveller reports it in the application. The sender and the Yadony team are informed. The traveller can then refuse the parcel: transport paid by card or Mobile Money is refunded in full. This refusal does not count towards the refused parcels mentioned in Article 11.",
+                "The date of delivery to the traveller is an estimate: it depends on the merchant. If receipt is not confirmed before the traveller departs, the parcel is postponed. The sender then chooses either to cancel, free of charge and with a refund of the transport, or to wait for the same traveller's next trip to the same city, at the same price. They can still cancel free of charge until the traveller has added the parcel to that new trip. After 60 days of postponement, the parcel is cancelled automatically and the transport is refunded in full.",
+                "If a package arrives at, or remains with, the traveller when the parcel has been cancelled or refused, the traveller keeps it for 30 days from the day its presence is reported in the application. During that period the sender arranges, at their own expense and with the help of the Yadony team, for it to be collected or returned to the merchant. After that period, the Yadony team decides what happens next.",
+                "The rules on online purchases delivered to the traveller and on cash on delivery (Articles 2, 4, 6, 7, 10, 12 and 13) apply from [EFFECTIVE DATE TO BE SET]."
+              ]
             }
           ]
         },
@@ -417,7 +430,8 @@
               "p": [
                 "At handover, the traveller scans the parcel's QR code (DON-XXXXXX format) and takes a photo. The parcel is then scanned at three stages: Departure, Transit and Arrival. Every scan is timestamped and geolocated.",
                 "The sender follows the journey in real time in the application. The recipient in the destination country can track the parcel from a simple web page, with no account or application, even on a basic phone with a slow connection.",
-                "If the traveller has no network (airport, plane), scans are stored and sent automatically as soon as the connection returns."
+                "If the traveller has no network (airport, plane), scans are stored and sent automatically as soon as the connection returns.",
+                "For an online purchase delivered to the traveller, there is no QR code scan at handover. The traveller's confirmation of receipt, with at least one photo, replaces that scan and the departure scan. It is timestamped but not geolocated. Tracking then continues in the same way."
               ]
             }
           ]
@@ -433,12 +447,12 @@
               "ul": [
                 "Bank card (Visa, Mastercard), Apple Pay or Google Pay via Stripe",
                 "Mobile Money: Wave, Orange Money and other operators depending on the country",
-                "Cash, handed to the traveller in person when the parcel is handed over, if the traveller accepts it"
+                "Cash, if the traveller accepts it: handed to the traveller in person when the parcel is handed over or, for an online purchase delivered to the traveller, handed over by the recipient on delivery"
               ]
             },
             {
               "p": [
-                "Except for cash agreed in the application and handed to the traveller when the parcel is handed over, any payment made outside the platform is prohibited. The messaging system automatically blocks attempts to exchange contact details to bypass Yadony.",
+                "Except for cash agreed in the application and handed to the traveller when the parcel is handed over or, for an online purchase delivered to the traveller, on delivery, any payment made outside the platform is prohibited. This does not apply to the price of an online purchase, which is paid directly to the merchant. The messaging system automatically blocks attempts to exchange contact details to bypass Yadony.",
                 "Biometric validation (fingerprint, Face ID or PIN code) is optional before any payment."
               ]
             },
@@ -449,6 +463,16 @@
                 "With cash, the money passes from hand to hand: this hold does not apply.",
                 "Delivery is confirmed by the recipient: they enter a 6-digit code received by SMS on the tracking page. The traveller is paid within the following 24 hours, at most 48 hours depending on their bank.",
                 "If the recipient does not confirm within 48 hours, the Yadony team can release the payment manually, only after a check. That action is logged. An honest traveller never waits indefinitely."
+              ]
+            },
+            {
+              "sub": "Cash on delivery (online purchase)",
+              "p": [
+                "When the transport of an online purchase delivered to the traveller is paid in cash, it is the recipient who pays the traveller, on delivery, in the destination country. The currency and the amount, service fee included, are those shown in the application and on the tracking page. The sender tells the recipient how much to prepare.",
+                "The recipient checks the parcel, hands the amount to the traveller, then confirms delivery with their code. The traveller keeps the parcel until they have received the amount shown.",
+                "The traveller advances the service fee when they confirm the parcel. If the parcel is cancelled, refused by the traveller when the package arrives, or never claimed by the recipient by the end of the holding period shown in the application, this fee is returned to them, to the wallet or card used.",
+                "Yadony does not receive this amount and therefore cannot refund it. If the parcel is cancelled or refused before delivery, the sender has paid nothing for the transport: there is nothing to refund to them.",
+                "These rules apply from the date given at the end of Article 4."
               ]
             },
             {
@@ -578,6 +602,13 @@
                 "A sender who opens 3 disputes without evidence is suspended automatically.",
                 "If the dispute is not resolved to your satisfaction, you can turn free of charge to an approved consumer mediator."
               ]
+            },
+            {
+              "sub": "Online purchase delivered to the traveller",
+              "p": [
+                "An item found by the traveller to be missing, different or damaged when the package arrives is the merchant's responsibility: the sender contacts the merchant. The guarantee described above covers transport only, from the traveller's confirmation of receipt.",
+                "The expected delivery date is the date of handover to the recipient, not the date the package reaches the traveller. If the parcel is postponed, it is that of the new trip. The receipt photos and the order information are part of the evidence examined."
+              ]
             }
           ]
         },
@@ -607,6 +638,13 @@
                 "Yadony: responsible for the proper operation of the platform and the escrow. Yadony is not responsible for the contents of parcels, for damage during transport, or for users' actions.",
                 "The traveller: responsible for the parcel from the departure scan until delivery is confirmed. In the event of loss or damage, their liability is engaged up to the declared value.",
                 "The sender: responsible for the compliance of their parcel. Any false declaration engages their sole liability, including in the event of customs or criminal proceedings."
+              ]
+            },
+            {
+              "sub": "Online purchase delivered to the traveller",
+              "p": [
+                "Until the package has reached the traveller, its delivery is the responsibility of the merchant and the merchant's carrier.",
+                "As soon as the package arrives, the traveller takes care of it: they keep it in a safe place, do not use it and record its receipt in the application without delay. Confirmation of receipt replaces the departure scan: from that moment, the traveller is liable for the parcel under the conditions above, including during a postponement. They take the same care of a package kept after a cancellation or a refusal."
               ]
             }
           ]
@@ -639,6 +677,23 @@
               "sub": "Transfers outside the European Union",
               "p": [
                 "As part of the corridors to West Africa, some data may be transferred to Côte d'Ivoire, Senegal, Mali or Cameroon. These transfers are governed by the mechanisms provided for by the GDPR. Photos and documents are stored on European servers."
+              ]
+            },
+            {
+              "sub": "Online purchase delivered to the traveller",
+              "p": [
+                "For this service, we also process the following data:"
+              ],
+              "ul": [
+                "The traveller's receiving address and the name to write on the parcel: shown only to the sender concerned, under the conditions of Article 4, who then passes them on to the merchant. The sender no longer sees them in the application once the parcel has been delivered, cancelled or refused",
+                "The list of items, the link to or screenshot of the basket, and the order information recorded by the sender (number, amount, tracking link, screenshot): shown to the traveller",
+                "The photos of the package and its contents taken by the traveller: shown to the sender. One of them also appears on the parcel tracking page, at the departure step: anyone who has the link can see it"
+              ]
+            },
+            {
+              "p": [
+                "The Yadony team may view this data to deal with a problem or a dispute. Before adding a screenshot, hide anything that does not concern the order, such as your means of payment.",
+                "If the traveller deletes their account, their receiving address is erased. If it has already been shown to the sender and the parcel has not been delivered, it is erased 30 days after final deletion of the account, so that a package still on its way can be found."
               ]
             }
           ]

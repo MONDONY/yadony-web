@@ -344,7 +344,8 @@
               "p": [
                 "Yadony est un intermédiaire. Elle met en relation les voyageurs et les expéditeurs, sécurise les paiements et fournit les outils de suivi et de gestion des litiges. Yadony n'est pas un transporteur : elle n'exécute pas le transport physique des colis.",
                 "Les voyageurs sont des particuliers ou des professionnels du transport.",
-                "Yadony opère sur des corridors internationaux entre l'Europe, les États-Unis, le Canada et l'Afrique. La liste des corridors disponibles est consultable dans l'application et peut évoluer."
+                "Yadony opère sur des corridors internationaux entre l'Europe, les États-Unis, le Canada et l'Afrique. La liste des corridors disponibles est consultable dans l'application et peut évoluer.",
+                "Yadony permet aussi de faire livrer un achat en ligne chez un voyageur, qui le transporte ensuite jusqu'au destinataire. L'expéditeur choisit l'article, l'achète lui-même auprès du marchand et le paie directement à celui-ci. Yadony ne vend pas l'article, n'encaisse pas son prix et n'est liée à aucun marchand. La livraison jusqu'au voyageur, la garantie, l'échange et le remboursement de l'article relèvent du marchand."
               ]
             }
           ]
@@ -395,6 +396,18 @@
                 "Les marchandises destinées à la revente doivent être déclarées comme telles dans la description du colis. Les droits et taxes de douane sont à la charge de l'expéditeur. Le voyageur reste libre de refuser de les transporter.",
                 "Les ajouts suivants à cet article s'appliquent à partir du 10 décembre 2026 : batteries externes ; espèces et moyens de paiement ; or, métaux précieux, pierres précieuses et bijoux de valeur ; médicaments sur ordonnance ; viande, lait et produits laitiers envoyés vers l'Union européenne ; déclaration des marchandises destinées à la revente."
               ]
+            },
+            {
+              "sub": "Achat en ligne livré chez le voyageur",
+              "p": [
+                "Avant d'accepter la demande, le voyageur voit les articles prévus, donne son accord pour recevoir le carton et indique l'adresse où le marchand le livrera. Cette adresse est montrée à l'expéditeur une fois la demande acceptée et le transport payé ou, pour un paiement en espèces, une fois les frais de service réglés par le voyageur. Elle ne sert qu'à la livraison de cet achat. L'expéditeur ne doit rien commander avant de l'avoir reçue.",
+                "Les articles interdits le sont aussi pour un achat en ligne, et les droits et taxes de douane restent à la charge de l'expéditeur. Aucun rendez-vous de remise n'est fixé : les règles de l'article 5 sur ce rendez-vous ne s'appliquent pas.",
+                "À l'arrivée du carton, le voyageur l'ouvre, vérifie son contenu, le pèse et le photographie. L'expéditeur accepte cette ouverture et ces photos en utilisant ce service. Si tout est conforme, le voyageur confirme la réception dans l'application. Avant son départ, cette confirmation vaut remise du colis : l'expéditeur ne peut alors plus annuler dans l'application et, en cas de difficulté, il contacte l'équipe Yadony.",
+                "Si un article manque, est différent, abîmé ou interdit, le voyageur le signale dans l'application. L'expéditeur et l'équipe Yadony sont prévenus. Le voyageur peut alors refuser le colis : le transport payé par carte ou Mobile Money est remboursé intégralement. Ce refus ne compte pas parmi les colis refusés de l'article 11.",
+                "La date de livraison chez le voyageur est une estimation : elle dépend du marchand. Si la réception n'est pas confirmée avant le départ du voyageur, le colis est reporté. L'expéditeur choisit alors d'annuler, sans frais et avec remboursement du transport, ou d'attendre le prochain voyage du même voyageur vers la même ville, au même prix. Il peut encore annuler sans frais tant que le voyageur n'a pas ajouté le colis à ce nouveau voyage. Après 60 jours de report, le colis est annulé automatiquement et le transport est remboursé intégralement.",
+                "Si un carton arrive ou reste chez le voyageur alors que le colis est annulé ou refusé, le voyageur le garde 30 jours à partir du jour où sa présence est signalée dans l'application. Pendant ce délai, l'expéditeur organise, à ses frais et avec l'aide de l'équipe Yadony, son retrait ou son retour au marchand. Passé ce délai, l'équipe Yadony décide de la suite.",
+                "Les règles sur l'achat en ligne livré chez le voyageur et sur les espèces à la livraison (articles 2, 4, 6, 7, 10, 12 et 13) s'appliquent à partir du [DATE D'ENTRÉE EN VIGUEUR À FIXER]."
+              ]
             }
           ]
         },
@@ -417,7 +430,8 @@
               "p": [
                 "À la remise, le voyageur scanne le code QR du colis (format DON-XXXXXX) et prend une photo. Le colis est ensuite scanné à trois étapes : Départ, Transit et Arrivée. Chaque scan est horodaté et géolocalisé.",
                 "L'expéditeur suit le trajet en temps réel dans l'application. Le destinataire au pays peut suivre le colis depuis une simple page web, sans compte ni application, même sur un téléphone basique en connexion lente.",
-                "Si le voyageur n'a pas de réseau (aéroport, avion), les scans sont mémorisés et envoyés automatiquement dès que la connexion revient."
+                "Si le voyageur n'a pas de réseau (aéroport, avion), les scans sont mémorisés et envoyés automatiquement dès que la connexion revient.",
+                "Pour un achat en ligne livré chez le voyageur, il n'y a pas de scan du code QR à la remise. La confirmation de réception par le voyageur, avec au moins une photo, remplace ce scan et le scan de départ. Elle est horodatée, mais pas géolocalisée. Le suivi continue ensuite de la même façon."
               ]
             }
           ]
@@ -433,12 +447,12 @@
               "ul": [
                 "Carte bancaire (Visa, Mastercard), Apple Pay ou Google Pay via Stripe",
                 "Mobile Money : Wave, Orange Money et autres opérateurs selon le pays",
-                "Espèces, remises en main propre au voyageur lors de la remise du colis, si le voyageur les accepte"
+                "Espèces, si le voyageur les accepte : remises en main propre au voyageur lors de la remise du colis ou, pour un achat en ligne livré chez le voyageur, remises par le destinataire lors de la livraison"
               ]
             },
             {
               "p": [
-                "À l'exception des espèces convenues dans l'application et remises au voyageur lors de la remise du colis, tout paiement effectué en dehors de la plateforme est interdit. La messagerie bloque automatiquement les tentatives d'échange de coordonnées pour contourner Yadony.",
+                "À l'exception des espèces convenues dans l'application et remises au voyageur lors de la remise du colis ou, pour un achat en ligne livré chez le voyageur, lors de la livraison, tout paiement effectué en dehors de la plateforme est interdit. Le prix d'un achat en ligne, payé directement au marchand, n'est pas concerné. La messagerie bloque automatiquement les tentatives d'échange de coordonnées pour contourner Yadony.",
                 "Une validation biométrique (empreinte, Face ID ou code PIN) est optionnelle avant tout paiement."
               ]
             },
@@ -449,6 +463,16 @@
                 "En espèces, l'argent passe de main à main : ce blocage ne s'applique pas.",
                 "La livraison est confirmée par le destinataire : il saisit un code à 6 chiffres reçu par SMS sur la page de suivi. Le voyageur est payé dans les 24 heures suivantes, au plus tard 48 heures selon sa banque.",
                 "Si le destinataire ne confirme pas sous 48 heures, l'équipe Yadony peut débloquer le paiement manuellement, uniquement après une vérification. Cette action est tracée. Un voyageur honnête n'attend jamais indéfiniment."
+              ]
+            },
+            {
+              "sub": "Espèces à la livraison (achat en ligne)",
+              "p": [
+                "Quand le transport d'un achat en ligne livré chez le voyageur est payé en espèces, c'est le destinataire qui paie le voyageur, à la livraison, dans le pays d'arrivée. La devise et le montant, frais de service compris, sont ceux affichés dans l'application et sur la page de suivi. L'expéditeur prévient le destinataire de la somme à préparer.",
+                "Le destinataire vérifie le colis, remet la somme au voyageur, puis confirme la livraison avec son code. Le voyageur garde le colis tant qu'il n'a pas reçu la somme affichée.",
+                "Le voyageur avance les frais de service quand il confirme le colis. Si le colis est annulé, refusé par le voyageur à l'arrivée du carton, ou jamais réclamé par le destinataire à la fin du délai de garde affiché dans l'application, ces frais lui sont rendus, sur le portefeuille ou la carte utilisés.",
+                "Yadony ne reçoit pas cette somme et ne peut donc pas la rembourser. Si le colis est annulé ou refusé avant la livraison, l'expéditeur n'a rien payé pour le transport : il n'y a rien à lui rembourser.",
+                "Ces règles s'appliquent à partir de la date indiquée à la fin de l'article 4."
               ]
             },
             {
@@ -578,6 +602,13 @@
                 "Un expéditeur qui ouvre 3 litiges sans preuve est suspendu automatiquement.",
                 "Si le litige n'est pas résolu à votre satisfaction, vous pouvez recourir gratuitement à un médiateur de la consommation agréé."
               ]
+            },
+            {
+              "sub": "Achat en ligne livré chez le voyageur",
+              "p": [
+                "Un article manquant, différent ou abîmé, constaté par le voyageur à l'arrivée du carton, relève du marchand : l'expéditeur s'adresse à lui. La garantie décrite ci-dessus ne couvre que le transport, à partir de la confirmation de réception par le voyageur.",
+                "La date de livraison prévue est celle de la remise au destinataire, et non celle de l'arrivée du carton chez le voyageur. Si le colis est reporté, c'est celle du nouveau voyage. Les photos de réception et les informations de commande font partie des preuves examinées."
+              ]
             }
           ]
         },
@@ -607,6 +638,13 @@
                 "Yadony : responsable du bon fonctionnement de la plateforme et du séquestre. Yadony n'est pas responsable du contenu des colis, des dommages pendant le transport, ni des actes des utilisateurs.",
                 "Le voyageur : responsable du colis dès le scan de départ et jusqu'à la confirmation de livraison. En cas de perte ou de dommage, sa responsabilité est engagée à hauteur de la valeur déclarée.",
                 "L'expéditeur : responsable de la conformité de son colis. Toute fausse déclaration engage sa seule responsabilité, y compris en cas de poursuites douanières ou pénales."
+              ]
+            },
+            {
+              "sub": "Achat en ligne livré chez le voyageur",
+              "p": [
+                "Tant que le carton n'est pas arrivé chez le voyageur, sa livraison relève du marchand et de son transporteur.",
+                "Dès l'arrivée du carton, le voyageur en prend soin : il le garde en lieu sûr, ne l'utilise pas et enregistre sans attendre sa réception dans l'application. La confirmation de réception remplace le scan de départ : à partir de ce moment, le voyageur est responsable du colis dans les conditions ci-dessus, y compris pendant un report. Il prend le même soin d'un carton gardé après une annulation ou un refus."
               ]
             }
           ]
@@ -639,6 +677,23 @@
               "sub": "Transferts hors Union Européenne",
               "p": [
                 "Dans le cadre des corridors vers l'Afrique de l'Ouest, certaines données peuvent être transférées vers la Côte d'Ivoire, le Sénégal, le Mali ou le Cameroun. Ces transferts sont encadrés par les mécanismes prévus par le RGPD. Les photos et documents sont stockés sur des serveurs européens."
+              ]
+            },
+            {
+              "sub": "Achat en ligne livré chez le voyageur",
+              "p": [
+                "Pour ce service, nous traitons aussi les données suivantes :"
+              ],
+              "ul": [
+                "L'adresse de réception du voyageur et le nom à écrire sur le colis : montrés au seul expéditeur concerné, dans les conditions de l'article 4, puis transmis par lui au marchand. L'expéditeur ne les voit plus dans l'application une fois le colis livré, annulé ou refusé",
+                "La liste des articles, le lien ou la capture du panier, et les informations de commande enregistrées par l'expéditeur (numéro, montant, lien de suivi, capture) : montrés au voyageur",
+                "Les photos du carton et de son contenu, prises par le voyageur : montrées à l'expéditeur. L'une d'elles apparaît aussi sur la page de suivi du colis, à l'étape de départ : toute personne qui a le lien peut la voir"
+              ]
+            },
+            {
+              "p": [
+                "L'équipe Yadony peut consulter ces données pour traiter un problème ou un litige. Avant d'ajouter une capture, masquez ce qui ne concerne pas la commande, par exemple votre moyen de paiement.",
+                "Si le voyageur supprime son compte, son adresse de réception est effacée. Si elle a déjà été montrée à l'expéditeur et que le colis n'est pas livré, elle est effacée 30 jours après la suppression définitive du compte, pour pouvoir retrouver un carton encore en chemin."
               ]
             }
           ]

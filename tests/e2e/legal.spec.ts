@@ -80,6 +80,18 @@ for (const { name, path, toc, crumb } of PAGES) {
   })
 }
 
+// Garde-fou de publication : une fusion sur `main` met les CGU en ligne en une
+// minute environ, et l'article 18 impose un préavis de 30 jours. Ce test reste
+// ROUGE tant que la date d'application n'est pas écrite à la place du marqueur.
+// Il est ici, dans la dernière étape bloquante de la CI, pour que toutes les
+// autres vérifications tournent quand même sur un brouillon.
+for (const path of ['/cgu', '/en/terms']) {
+  test(`${path} : aucune date d'application ne reste à fixer`, async ({ page }) => {
+    await page.goto(path)
+    expect((await bodyText(page)).match(/\[[^\]]*(À FIXER|TO BE SET)\]/g) ?? []).toEqual([])
+  })
+}
+
 test('un clic dans le sommaire amène à la section', async ({ page, isMobile }) => {
   await page.goto('/cgu')
   const nav = await openToc(page, isMobile, 'Sommaire')

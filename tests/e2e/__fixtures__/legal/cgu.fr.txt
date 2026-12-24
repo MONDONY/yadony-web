@@ -162,9 +162,9 @@ Achat en ligne livré chez le voyageur
 Pour ce service, nous traitons aussi les données suivantes :
 L'adresse de réception du voyageur et le nom à écrire sur le colis : montrés au seul expéditeur concerné, dans les conditions de l'article 4, puis transmis par lui au marchand. L'expéditeur ne les voit plus dans l'application une fois le colis livré, annulé ou refusé
 La liste des articles, le lien ou la capture du panier, et les informations de commande enregistrées par l'expéditeur (numéro, montant, lien de suivi, capture) : montrés au voyageur
-Les photos du carton et de son contenu, prises par le voyageur : montrées à l'expéditeur
+Les photos du carton et de son contenu, prises par le voyageur : montrées à l'expéditeur. L'une d'elles apparaît aussi sur la page de suivi du colis, à l'étape de départ : toute personne qui a le lien peut la voir
 L'équipe Yadony peut consulter ces données pour traiter un problème ou un litige. Avant d'ajouter une capture, masquez ce qui ne concerne pas la commande, par exemple votre moyen de paiement.
-Si le voyageur supprime son compte, son adresse de réception est effacée. Si elle a déjà été montrée à l'expéditeur et que le colis n'est pas livré, elle est effacée 30 jours après la suppression du compte, pour pouvoir retrouver un carton encore en chemin.
+Si le voyageur supprime son compte, son adresse de réception est effacée. Si elle a déjà été montrée à l'expéditeur et que le colis n'est pas livré, elle est effacée 30 jours après la suppression définitive du compte, pour pouvoir retrouver un carton encore en chemin.
 Article 14. Les notifications
 Yadony vous envoie des notifications via l'application (canal principal) et par SMS (canal de secours). Pour les 3 événements critiques (paiement reçu, livraison confirmée, litige ouvert), si votre téléphone n'accuse pas réception en 60 secondes, un SMS part automatiquement. Deux opérateurs SMS différents assurent la continuité en cas de panne.
 Article 15. Propriété intellectuelle

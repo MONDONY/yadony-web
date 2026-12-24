@@ -687,13 +687,13 @@
               "ul": [
                 "The traveller's receiving address and the name to write on the parcel: shown only to the sender concerned, under the conditions of Article 4, who then passes them on to the merchant. The sender no longer sees them in the application once the parcel has been delivered, cancelled or refused",
                 "The list of items, the link to or screenshot of the basket, and the order information recorded by the sender (number, amount, tracking link, screenshot): shown to the traveller",
-                "The photos of the package and its contents taken by the traveller: shown to the sender"
+                "The photos of the package and its contents taken by the traveller: shown to the sender. One of them also appears on the parcel tracking page, at the departure step: anyone who has the link can see it"
               ]
             },
             {
               "p": [
                 "The Yadony team may view this data to deal with a problem or a dispute. Before adding a screenshot, hide anything that does not concern the order, such as your means of payment.",
-                "If the traveller deletes their account, their receiving address is erased. If it has already been shown to the sender and the parcel has not been delivered, it is erased 30 days after the account is deleted, so that a package still on its way can be found."
+                "If the traveller deletes their account, their receiving address is erased. If it has already been shown to the sender and the parcel has not been delivered, it is erased 30 days after final deletion of the account, so that a package still on its way can be found."
               ]
             }
           ]

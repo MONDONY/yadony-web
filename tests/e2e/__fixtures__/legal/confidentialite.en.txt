@@ -1,5 +1,5 @@
 Privacy policy
-Last updated: November 10, 2026. Yadony is a mobile marketplace connecting travellers with spare luggage space to senders wishing to send parcels to their relatives. Our service covers corridors from Europe, the United States, Canada and Africa to all the destinations we serve. We designed Yadony around one core principle: we keep only the strict minimum of personal data internally. Sensitive data (identity, authentication, official documents) is entrusted to trusted, globally recognised specialised partners who process it with a level of security and compliance we could not reach alone. By using Yadony, you accept the practices described in this document. This English version is provided for convenience; the French version prevails.
+Last updated: December 28, 2026. Yadony is a mobile marketplace connecting travellers with spare luggage space to senders wishing to send parcels to their relatives. Our service covers corridors from Europe, the United States, Canada and Africa to all the destinations we serve. We designed Yadony around one core principle: we keep only the strict minimum of personal data internally. Sensitive data (identity, authentication, official documents) is entrusted to trusted, globally recognised specialised partners who process it with a level of security and compliance we could not reach alone. By using Yadony, you accept the practices described in this document. This English version is provided for convenience; the French version prevails.
 1. Who is responsible for your data?
 Data controller: YADONY SAS, a simplified joint-stock company registered in France under SIREN number 108 733 510.
 Data Protection Officer (DPO): dpo@yadony.com. General contact: contact@yadony.com.
@@ -134,6 +134,7 @@ Yadony never sells your data to third parties. The only data sharing that takes 
 Other sharing cases
 Beyond those partners:
 Between users: your first name, profile photo, rating and badge are visible to other users as part of the normal service.
+Last seen: the people you chat with in messages can see whether you are online and how long ago you left. Your public profile only shows it to the nearest day. You can hide it in Settings, Privacy.
 With the authorities: where the law requires it (judicial requisition, tax obligation, anti-money-laundering), we must disclose certain data to the competent authorities.
 In a dispute: the relevant evidence (scans, link to the Cloudflare photos, messages) may be shared between the parties involved.
 Business transfer: in the event of a merger or acquisition, your data could be transferred to the acquirer. You would be informed beforehand.

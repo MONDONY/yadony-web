@@ -745,7 +745,7 @@
         "description": "Comment Yadony protège vos données : minimum de données en interne, partenaires certifiés (Firebase, Stripe, Cloudflare), durées de conservation et droits RGPD."
       },
       "title": "Politique de confidentialité",
-      "intro": "Dernière mise à jour : 28 décembre 2026. Yadony est une place de marché mobile qui met en relation des voyageurs disposant de place dans leurs bagages avec des expéditeurs souhaitant envoyer des colis à leurs proches. Notre service couvre les corridors depuis l'Europe, les États-Unis, le Canada et l'Afrique vers toutes les destinations que nous desservons. Nous avons conçu Yadony avec un principe fondamental : nous ne conservons que le strict minimum de données personnelles en interne. Les données sensibles (identité, authentification, documents officiels) sont confiées à des partenaires spécialisés de confiance, reconnus mondialement, qui les traitent avec un niveau de sécurité et de conformité que nous ne pourrions pas atteindre seuls. En utilisant Yadony, vous acceptez les pratiques décrites dans ce document.",
+      "intro": "Dernière mise à jour : 31 décembre 2026. Yadony est une place de marché mobile qui met en relation des voyageurs disposant de place dans leurs bagages avec des expéditeurs souhaitant envoyer des colis à leurs proches. Notre service couvre les corridors depuis l'Europe, les États-Unis, le Canada et l'Afrique vers toutes les destinations que nous desservons. Nous avons conçu Yadony avec un principe fondamental : nous ne conservons que le strict minimum de données personnelles en interne. Les données sensibles (identité, authentification, documents officiels) sont confiées à des partenaires spécialisés de confiance, reconnus mondialement, qui les traitent avec un niveau de sécurité et de conformité que nous ne pourrions pas atteindre seuls. En utilisant Yadony, vous acceptez les pratiques décrites dans ce document.",
       "articles": [
         {
           "title": "1. Qui est responsable de vos données ?",
@@ -896,9 +896,11 @@
               ]
             },
             {
-              "sub": "3.8 Twilio : envoi des SMS",
+              "sub": "3.8 Twilio et WhatsApp (Meta) : envoi des codes et des SMS",
               "p": [
-                "Twilio envoie les SMS contenant votre code de connexion à usage unique, ainsi que certains SMS de notification. Pour cela, Twilio reçoit votre numéro de téléphone et le contenu du message."
+                "Twilio envoie les SMS contenant votre code de connexion à usage unique, ainsi que certains SMS de notification. Pour cela, Twilio reçoit votre numéro de téléphone et le contenu du message.",
+                "Dans certains pays, le code de connexion est envoyé par WhatsApp : Meta reçoit alors votre numéro de téléphone et le message contenant le code.",
+                "Meta nous indique ensuite si ce message a été envoyé, reçu, lu ou refusé. Yadony garde cette information avec le code envoyé, pour repérer les codes qui n'arrivent pas."
               ]
             },
             {
@@ -1253,7 +1255,7 @@
               "ul": [
                 "Raison sociale : YADONY SAS, SIREN 108 733 510",
                 "Directeur de la publication : M. Dramane DIAKITE, Président",
-                "Partenaires techniques : Google Firebase, Stripe, Didit, pawaPay (Mobile Money : Wave, Orange Money et autres opérateurs), Cloudflare, PostHog, Sentry, Twilio, Resend, Stream, Google Maps, Anthropic (assistant IA)",
+                "Partenaires techniques : Google Firebase, Stripe, Didit, pawaPay (Mobile Money : Wave, Orange Money et autres opérateurs), Cloudflare, PostHog, Sentry, Twilio, Meta (WhatsApp), Resend, Stream, Google Maps, Anthropic (assistant IA)",
                 "Autorité de contrôle française : CNIL (www.cnil.fr)"
               ]
             }

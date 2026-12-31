@@ -1,5 +1,5 @@
 Politique de confidentialité
-Dernière mise à jour : 28 décembre 2026. Yadony est une place de marché mobile qui met en relation des voyageurs disposant de place dans leurs bagages avec des expéditeurs souhaitant envoyer des colis à leurs proches. Notre service couvre les corridors depuis l'Europe, les États-Unis, le Canada et l'Afrique vers toutes les destinations que nous desservons. Nous avons conçu Yadony avec un principe fondamental : nous ne conservons que le strict minimum de données personnelles en interne. Les données sensibles (identité, authentification, documents officiels) sont confiées à des partenaires spécialisés de confiance, reconnus mondialement, qui les traitent avec un niveau de sécurité et de conformité que nous ne pourrions pas atteindre seuls. En utilisant Yadony, vous acceptez les pratiques décrites dans ce document.
+Dernière mise à jour : 31 décembre 2026. Yadony est une place de marché mobile qui met en relation des voyageurs disposant de place dans leurs bagages avec des expéditeurs souhaitant envoyer des colis à leurs proches. Notre service couvre les corridors depuis l'Europe, les États-Unis, le Canada et l'Afrique vers toutes les destinations que nous desservons. Nous avons conçu Yadony avec un principe fondamental : nous ne conservons que le strict minimum de données personnelles en interne. Les données sensibles (identité, authentification, documents officiels) sont confiées à des partenaires spécialisés de confiance, reconnus mondialement, qui les traitent avec un niveau de sécurité et de conformité que nous ne pourrions pas atteindre seuls. En utilisant Yadony, vous acceptez les pratiques décrites dans ce document.
 1. Qui est responsable de vos données ?
 Responsable du traitement : YADONY SAS, société par actions simplifiée immatriculée au RCS de Créteil, SIREN 108 733 510.
 Délégué à la Protection des Données (DPO) : dpo@yadony.com. Contact général : contact@yadony.com.
@@ -58,8 +58,10 @@ Ces données sont rattachées à l'identifiant technique de votre compte, jamais
 3.7 Sentry : rapports de plantage et d'erreurs
 Quand l'application ou nos serveurs rencontrent une erreur, un rapport technique est envoyé à Sentry pour que nous puissions la corriger. Ce rapport contient la description de l'erreur, l'écran ou l'action en cours et des informations techniques sur l'appareil (modèle, système, version de l'application). L'application est configurée pour ne pas transmettre à Sentry vos données personnelles par défaut.
 Quand vous signalez un problème depuis l'application, votre message et les captures d'écran que vous joignez sont aussi transmis à Sentry.
-3.8 Twilio : envoi des SMS
+3.8 Twilio et WhatsApp (Meta) : envoi des codes et des SMS
 Twilio envoie les SMS contenant votre code de connexion à usage unique, ainsi que certains SMS de notification. Pour cela, Twilio reçoit votre numéro de téléphone et le contenu du message.
+Dans certains pays, le code de connexion est envoyé par WhatsApp : Meta reçoit alors votre numéro de téléphone et le message contenant le code.
+Meta nous indique ensuite si ce message a été envoyé, reçu, lu ou refusé. Yadony garde cette information avec le code envoyé, pour repérer les codes qui n'arrivent pas.
 3.9 Resend : envoi des codes par e-mail
 Quand vous vous connectez ou ajoutez une adresse e-mail à votre compte, le code de vérification vous est envoyé par e-mail via Resend. Pour cela, Resend reçoit votre adresse e-mail et le contenu du message.
 3.10 Stream : appels audio
@@ -218,7 +220,7 @@ Adresse postale : 7 avenue Pablo Picasso, Appartement 375, 94120 Fontenay-sous-B
 Informations légales
 Raison sociale : YADONY SAS, SIREN 108 733 510
 Directeur de la publication : M. Dramane DIAKITE, Président
-Partenaires techniques : Google Firebase, Stripe, Didit, pawaPay (Mobile Money : Wave, Orange Money et autres opérateurs), Cloudflare, PostHog, Sentry, Twilio, Resend, Stream, Google Maps, Anthropic (assistant IA)
+Partenaires techniques : Google Firebase, Stripe, Didit, pawaPay (Mobile Money : Wave, Orange Money et autres opérateurs), Cloudflare, PostHog, Sentry, Twilio, Meta (WhatsApp), Resend, Stream, Google Maps, Anthropic (assistant IA)
 Autorité de contrôle française : CNIL (www.cnil.fr)
 18. Affichage public des trajets
 Les trajets que les voyageurs publient sur Yadony sont affichés sur yadony.com, dans une recherche des trajets à venir. Tout visiteur du site peut les consulter sans créer de compte.

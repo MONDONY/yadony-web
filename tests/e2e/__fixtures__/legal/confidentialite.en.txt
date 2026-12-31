@@ -1,5 +1,5 @@
 Privacy policy
-Last updated: December 28, 2026. Yadony is a mobile marketplace connecting travellers with spare luggage space to senders wishing to send parcels to their relatives. Our service covers corridors from Europe, the United States, Canada and Africa to all the destinations we serve. We designed Yadony around one core principle: we keep only the strict minimum of personal data internally. Sensitive data (identity, authentication, official documents) is entrusted to trusted, globally recognised specialised partners who process it with a level of security and compliance we could not reach alone. By using Yadony, you accept the practices described in this document. This English version is provided for convenience; the French version prevails.
+Last updated: December 31, 2026. Yadony is a mobile marketplace connecting travellers with spare luggage space to senders wishing to send parcels to their relatives. Our service covers corridors from Europe, the United States, Canada and Africa to all the destinations we serve. We designed Yadony around one core principle: we keep only the strict minimum of personal data internally. Sensitive data (identity, authentication, official documents) is entrusted to trusted, globally recognised specialised partners who process it with a level of security and compliance we could not reach alone. By using Yadony, you accept the practices described in this document. This English version is provided for convenience; the French version prevails.
 1. Who is responsible for your data?
 Data controller: YADONY SAS, a simplified joint-stock company registered in France under SIREN number 108 733 510.
 Data Protection Officer (DPO): dpo@yadony.com. General contact: contact@yadony.com.
@@ -58,8 +58,10 @@ This data is linked to your account's technical identifier, never to your phone 
 3.7 Sentry: crash and error reports
 When the app or our servers run into an error, a technical report is sent to Sentry so that we can fix it. This report contains the error description, the screen or action in progress and technical information about the device (model, operating system, app version). The app is configured not to send your personal data to Sentry by default.
 When you report a problem from the app, your message and any screenshots you attach are also sent to Sentry.
-3.8 Twilio: sending text messages
+3.8 Twilio and WhatsApp (Meta): sending codes and text messages
 Twilio sends the text messages containing your one-time sign-in code, as well as some notification text messages. To do so, Twilio receives your phone number and the content of the message.
+In some countries, the sign-in code is sent through WhatsApp: Meta then receives your phone number and the message containing the code.
+Meta then tells us whether that message was sent, received, read or rejected. Yadony keeps this information with the code that was sent, to spot codes that do not arrive.
 3.9 Resend: sending codes by e-mail
 When you sign in or add an e-mail address to your account, the verification code is sent to you by e-mail through Resend. To do so, Resend receives your e-mail address and the content of the message.
 3.10 Stream: audio calls
@@ -218,7 +220,7 @@ Postal address: 7 avenue Pablo Picasso, Appartement 375, 94120 Fontenay-sous-Boi
 Legal information
 Company name: YADONY SAS, SIREN 108 733 510
 Publication director: Mr Dramane DIAKITE, President
-Technical partners: Google Firebase, Stripe, Didit, pawaPay (Mobile Money: Wave, Orange Money and other operators), Cloudflare, PostHog, Sentry, Twilio, Resend, Stream, Google Maps, Anthropic (AI assistant)
+Technical partners: Google Firebase, Stripe, Didit, pawaPay (Mobile Money: Wave, Orange Money and other operators), Cloudflare, PostHog, Sentry, Twilio, Meta (WhatsApp), Resend, Stream, Google Maps, Anthropic (AI assistant)
 French supervisory authority: CNIL (www.cnil.fr)
 18. Public display of trips
 The trips that travelers publish on Yadony are displayed on yadony.com, in a search of upcoming trips. Any visitor to the site can view them without creating an account.
